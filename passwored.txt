@@ -1,0 +1,5 @@
+{
+  "username": "lopo",
+  "email": "lopo@gmail.com",
+  "password": "lopo123"
+}
